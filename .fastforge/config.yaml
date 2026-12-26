@@ -1,0 +1,8 @@
+project:
+  display_name: Quickstart Wails
+  app_id: dev.fastforge.quickstart-wails
+  description: Quickstart template for building, packaging, and publishing Wails (Go) apps with Fastforge
+  homepage: https://fastforge.dev
+  icon: assets/icon.png
+  license: MIT
+  maintainer: Fastforge <team@fastforge.dev>

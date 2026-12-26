@@ -1,0 +1,4 @@
+build/
+dist/
+.minact/
+.DS_Store
