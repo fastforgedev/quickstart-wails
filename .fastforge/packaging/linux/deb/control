@@ -1,0 +1,8 @@
+Package: ${PACKAGE_NAME}
+Version: ${PACKAGE_VERSION}
+Architecture: ${PACKAGE_ARCH}
+Section: x11
+Priority: optional
+Maintainer: ${APP_MAINTAINER}
+Depends: ${shlibs:Depends}, libgtk-4-1, libwebkitgtk-6.0-4
+Description: ${APP_DISPLAY_NAME}
